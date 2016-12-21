@@ -1,3 +1,3 @@
-My projects releases for public testing OR for playing
+My projects releases for public testing OR playing
 
 [[BattlePong]]
