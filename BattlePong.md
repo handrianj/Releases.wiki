@@ -4,6 +4,8 @@ Battlepong is a game for Android (2.3+) where the goal is to capture all the Cor
 
 The goal of the game is to Destroy all enemy cores using the virus while keeping yours alive. The first player to destroy all the enemy cores wins the round.
 
+![Game instructions](https://raw.githubusercontent.com/handrianj/Releases/master/img/instructions.PNG)
+
 1. On the bottom this is YOU. you can move the shield (the white polygon) by using your fingers. Move the polygon in order to touch the ball (3). You can give different effects to the virus (the ball) by using the angles at the edges of the shield.
 
 2. The cores : defend yours and destroy the enemy ones. the core are destroyed they are touched by the ball (3)
