@@ -16,6 +16,7 @@ If you touch the virus with the bonus active, the ball will get a special effect
  * Super speed (Yellow color): the ball will move faster for 2 seconds
  * Invisible (Blue color): the ball will become invisible for both players for 2 seconds.
 
+5. The AI : You have to destroy all its core so it will loose it's power. Note that the AI has a Green color now, it means that it is ready to use the teleport power.
 
 # Releases notes : 
 
