@@ -12,9 +12,9 @@ The goal of the game is to Destroy all enemy cores using the virus while keeping
 
 4. Bonus : Use the shields to capture the bonus (by touching it). Your shield will change color when you will have a bonus. To activate the bonus, press 2 fingers on the screen to activate the bonus.
 If you touch the virus with the bonus active, the ball will get a special effect. There are three special effects in total :
-* Teleport the ball : The ball will directly go to the ennemy side
-* Super speed : the ball will move faster for 2 seconds
-* Invisible : the ball will become invisible for both players for 2 seconds.
+ * Teleport the ball : The ball will directly go to the ennemy side
+ * Super speed : the ball will move faster for 2 seconds
+ * Invisible : the ball will become invisible for both players for 2 seconds.
 
 
 # Releases notes : 
