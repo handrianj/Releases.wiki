@@ -22,6 +22,11 @@ If you touch the virus with the bonus active, the ball will get a special effect
 
 # Releases notes : 
 
+0.2.5:
+* Improve the general layout to save space
+* Create new sprites for bonuses, player and cores
+* Bugfix : Pause menu never goes back to the game...
+
 0.2.4 : 
 * The gameplay is now vertical
 * Updating the menu style
