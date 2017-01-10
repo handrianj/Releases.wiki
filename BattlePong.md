@@ -22,6 +22,13 @@ If you touch the virus with the bonus active, the ball will get a special effect
 
 # Releases notes : 
 
+0.2.7:
+* Getting a smoother movement on the player shield
+* Bugfix on the sounds for victory sounds
+
+0.2.6:
+Now with sounds !!!
+
 0.2.5:
 * Improve the general layout to save space
 * Create new sprites for bonuses, player and cores
