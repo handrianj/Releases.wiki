@@ -12,7 +12,7 @@ The goal of the game is to Destroy all enemy cores using the virus while keeping
 
 3. The virus : it bounces at every impact and can destroy the cores. Make sure it doesn't touch yours
 
-4. Bonus : Use the shields to capture the bonus (by touching it). Your shield will change color when you will have a bonus activated. To activate the bonus, drag the bonus activator (#5) on the right 
+4. Bonus : Use the shields to capture the bonus (by touching it). Your shield will change color when you will have a bonus activated. To activate the bonus, drag the bonus activator (#6) on the right 
 If you touch the virus with the bonus active, the ball will get a special effect. There are three special effects in total :
  * Teleport the ball (Green color): The ball will directly go to the ennemy side
  * Super speed (Yellow color): the ball will move faster for 2 seconds
