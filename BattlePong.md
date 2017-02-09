@@ -12,7 +12,7 @@ The goal of the game is to Destroy all enemy cores using the virus while keeping
 
 3. The virus : it bounces at every impact and can destroy the cores. Make sure it doesn't touch yours
 
-4. Bonus : Use the shields to capture the bonus (by touching it). Your shield will change color when you will have a bonus. To activate the bonus, press 2 fingers on the screen to activate the bonus.
+4. Bonus : Use the shields to capture the bonus (by touching it). Your shield will change color when you will have a bonus activated. To activate the bonus, drag the bonus activator (#5) on the right 
 If you touch the virus with the bonus active, the ball will get a special effect. There are three special effects in total :
  * Teleport the ball (Green color): The ball will directly go to the ennemy side
  * Super speed (Yellow color): the ball will move faster for 2 seconds
@@ -20,7 +20,13 @@ If you touch the virus with the bonus active, the ball will get a special effect
 
 5. The AI : You have to destroy all its core so it will loose it's power. Note that the AI has a Green color now, it means that it is ready to use the teleport power.
 
+6. Bonus Activator : When you caught a bonus scroll it to the right to activate the bonus and turn the tide of the battle
+
 # Releases notes : 
+0.3: 
+* Balancing difficulty
+* Activating the bonuses using a swipe movement
+* Bugfix : The option menu is now consistent all over the game
 
 0.2.7:
 * Getting a smoother movement on the player shield
