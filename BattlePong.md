@@ -23,6 +23,13 @@ If you touch the virus with the bonus active, the ball will get a special effect
 6. Bonus Activator : When you caught a bonus scroll it to the right to activate the bonus and turn the tide of the battle
 
 # Releases notes : 
+0.4:
+* Complete Interface rehaul
+* AI Balance
+* 60 seconds timer mechanism
+* Teleportation behavior updated 
+* Bugfix : Game started in pause because forgot to setup timescale to 1 
+
 0.3.3:
 * Tutorial ! (finally)
 * AI Balance
